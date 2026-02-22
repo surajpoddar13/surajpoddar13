@@ -1,5 +1,6 @@
 # 💫 About Me:
-I'm currently working in Machine Learning and Artifical Intelligence<br>A guy who is a Student of Imaticus Learning <br>I'm looking for a collaborations or a join a team to participate in Hackatons of Data Science
+I’m currently working in Machine Learning and Artificial Intelligence. I am a data science student at Imarticus Learning, building my skills through practical projects and continuous learning. I enjoy collaborating with others and I’m looking to join teams or work together on Data Science hackathons to grow, learn, and create meaningful solutions.
+
 
 
 ## 🌐 Socials:
